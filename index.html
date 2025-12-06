@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AB Age Calculetor</title>
+    <!-- Bangla Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Three.js from CDN (Global Variable) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <!-- GSAP for UI Animations -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+</head>
+<body>
+    <div id="canvas-container"></div>
+
+    <div class="main-container">
+        <h1 class="title">AB Age Calculetor</h1>
+        
+        <div class="calculator-box">
+            <div class="input-group">
+                <div class="input-field">
+                    <label for="day">দিন</label>
+                    <input type="number" id="day" placeholder="DD" min="1" max="31">
+                </div>
+                <div class="input-field">
+                    <label for="month">মাস</label>
+                    <input type="number" id="month" placeholder="MM" min="1" max="12">
+                </div>
+                <div class="input-field">
+                    <label for="year">বছর</label>
+                    <input type="number" id="year" placeholder="YYYY" min="1900" max="2100">
+                </div>
+            </div>
+
+            <button id="calc-btn" class="calculate-btn">হিসাব করুন</button>
+
+            <div id="result" class="result-box hidden">
+                <p class="result-text">আপনার বয়স: <span id="age-show"></span></p>
+                <div class="detailed-age">
+                    <div class="age-item">
+                        <span id="years" class="age-val">0</span>
+                        <span class="age-label">বছর</span>
+                    </div>
+                    <div class="age-item">
+                        <span id="months" class="age-val">0</span>
+                        <span class="age-label">মাস</span>
+                    </div>
+                    <div class="age-item">
+                        <span id="days" class="age-val">0</span>
+                        <span class="age-label">দিন</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="footer">
+            <p>Design by AB Age Calculetor</p>
+        </footer>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
